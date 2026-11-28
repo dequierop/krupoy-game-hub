@@ -156,7 +156,7 @@
   "level": ["ม.4", "ม.5", "ม.6"],
   "description": "ฝึกจำรากศัพท์ชีววิทยาผ่านเกมวิ่ง เก็บไอเทม และหลบสิ่งกีดขวาง",
   "cover": "assets/bioroot-dash.jpg",
-  "url": "https://dequierop.github.io/krupoy-game-hub/BioRoot-Dash/",
+  "url": "https://bioroot-word-dash.vercel.app/",
   "featured": true
 }
 ]
